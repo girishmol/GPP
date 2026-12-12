@@ -52,3 +52,24 @@
 ## Known Issues
 
 None currently identified. Language implementation has not started.
+
+## Day 2 — December 11, 2026
+
+### Completed
+- Verified development environment and repository status.
+- Designed GPP's syntax and language rules.
+- Established static typing with optional type inference.
+- Defined arithmetic operators and type conversion rules.
+- Designed control structures, functions, arrays, and variable scope.
+- Established optional main function behavior.
+- Created the initial language specification (`docs/SPECIFICATION.md`).
+
+### Outstanding
+- Token definitions
+- Lexer implementation
+- Automated lexer tests
+
+### Next Session
+- Learn lexical analysis and tokenization.
+- Implement the initial lexer in Python.
+- Write and run automated lexer tests.
